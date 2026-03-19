@@ -1,0 +1,16 @@
+# Python Virtual Environment
+venv/
+__pycache__/
+
+# Local Databases (Do not push patient telemetry!)
+*.db
+*.sqlite3
+
+# Model Artifacts (These belong in an S3 bucket in production, not GitHub)
+*.pkl
+
+# Generated Data
+historical_triage_data.csv
+
+# Environment variables
+.env
